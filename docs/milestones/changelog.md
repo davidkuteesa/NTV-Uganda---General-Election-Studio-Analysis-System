@@ -14,3 +14,4 @@
 - [2015-11-12] Initial scoping with NTV Uganda newsroom for 2016 election coverage.
 - [2015-11-24] Drafted database schema for 2006, 2011, and 2016 electoral cycles.
 - [2015-12-03] Prototyped PHP/MySQL ingestion endpoints for district tally feeds.
+- [2015-12-11] Designed studio-contrast UI wireframes for on-air displays.
