@@ -1,1 +1,2 @@
 - [2016-02-01] Project kickoff and studio broadcast requirements gathering.
+- [2016-02-02] Drafted ER diagram for constituencies, districts, and candidate tallies.
