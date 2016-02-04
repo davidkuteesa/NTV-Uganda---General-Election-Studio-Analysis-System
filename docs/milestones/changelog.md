@@ -1,2 +1,3 @@
 - [2016-02-01] Project kickoff and studio broadcast requirements gathering.
 - [2016-02-02] Drafted ER diagram for constituencies, districts, and candidate tallies.
+- [2016-02-04] Built ingestion validation rules to reject duplicate polling-station submissions.
