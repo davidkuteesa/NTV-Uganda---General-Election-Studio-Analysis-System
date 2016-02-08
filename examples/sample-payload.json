@@ -1,0 +1,10 @@
+{
+  "election_year": 2016,
+  "region": "Central",
+  "district": "Kampala",
+  "updated_at": "2016-02-18T21:15:00+03:00",
+  "totals": [
+    { "candidate": "Yoweri Kaguta Museveni", "party": "NRM", "votes": 0 },
+    { "candidate": "Kizza Besigye", "party": "FDC", "votes": 0 }
+  ]
+}
