@@ -2,3 +2,4 @@
 - [2016-02-02] Drafted ER diagram for constituencies, districts, and candidate tallies.
 - [2016-02-04] Built ingestion validation rules to reject duplicate polling-station submissions.
 - [2016-02-05] Configured role-based permissions for data entry vs. studio verification editors.
+- [2016-02-09] Integrated AJAX polling endpoints with local JSON snapshot fallback.
