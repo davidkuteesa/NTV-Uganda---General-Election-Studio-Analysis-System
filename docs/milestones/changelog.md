@@ -3,3 +3,4 @@
 - [2016-02-04] Built ingestion validation rules to reject duplicate polling-station submissions.
 - [2016-02-05] Configured role-based permissions for data entry vs. studio verification editors.
 - [2016-02-09] Integrated AJAX polling endpoints with local JSON snapshot fallback.
+- [2016-02-10] Tuned Highcharts contrast themes for studio lighting and on-air readability.
