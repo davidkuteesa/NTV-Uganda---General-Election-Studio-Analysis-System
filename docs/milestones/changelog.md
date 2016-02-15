@@ -6,3 +6,4 @@
 - [2016-02-10] Tuned Highcharts contrast themes for studio lighting and on-air readability.
 - [2016-02-11] Added historical 2006 and 2011 comparison datasets for anchor context.
 - [2016-02-12] Ran end-to-end stress tests simulating peak election-night tally updates.
+- [2016-02-15] Election week studio dry-run with broadcast production team.
