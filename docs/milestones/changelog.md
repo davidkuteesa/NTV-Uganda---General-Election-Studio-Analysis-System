@@ -8,3 +8,4 @@
 - [2016-02-12] Ran end-to-end stress tests simulating peak election-night tally updates.
 - [2016-02-15] Election week studio dry-run with broadcast production team.
 - [2016-02-16] Final anchor walkthrough with Faridah Nakazibwe, Frank Walusimbi, and Joel Ssenyonyi.
+- [2016-02-17] Code freeze and pre-election backup snapshots deployed.
