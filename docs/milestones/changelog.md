@@ -10,3 +10,4 @@
 - [2016-02-16] Final anchor walkthrough with Faridah Nakazibwe, Frank Walusimbi, and Joel Ssenyonyi.
 - [2016-02-17] Code freeze and pre-election backup snapshots deployed.
 - [2016-02-18] Live polling-day broadcast coverage and real-time constituency tallying.
+- [2016-02-19] Continued live coverage, regional swing breakdowns, and audit verification.
