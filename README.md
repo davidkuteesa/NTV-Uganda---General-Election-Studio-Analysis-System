@@ -1,6 +1,6 @@
 # NTV Uganda — General Election Studio Analysis System
 
-> **Note:** Source code is private/proprietary. This repository serves as a project overview, architecture reference, and visual showcase of the broadcast analytics system deployed for NTV Uganda's **2016 General Election** studio coverage.
+> **Note:** The full source code is private and not publicly hosted here. However, I'm happy to walk through the codebase privately on demand for technical interviews or educational purposes.
 
 ## Overview
 A real-time broadcast analysis and data visualization system built for NTV Uganda's studio coverage of the **2016 Uganda General Election**, featuring live constituency-level tracking and head-to-head race breakdowns between major presidential contenders including **Yoweri Kaguta Museveni** and **Dr. Kizza Besigye**.
