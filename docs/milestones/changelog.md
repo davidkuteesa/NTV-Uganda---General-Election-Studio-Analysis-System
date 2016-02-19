@@ -7,7 +7,7 @@
 - [2016-02-11] Added historical 2006 and 2011 comparison datasets for anchor context.
 - [2016-02-12] Ran end-to-end stress tests simulating peak election-night tally updates.
 - [2016-02-15] Election week studio dry-run with broadcast production team.
-- [2016-02-16] Final anchor walkthrough with Faridah Nakazibwe, Frank Walusimbi, and Joel Ssenyonyi.
+- [2016-02-16] Final anchor walkthrough with Faridah Nakazibwe, Brian Mulondo, and Joel Ssenyonyi.
 - [2016-02-17] Code freeze and pre-election backup snapshots deployed.
 - [2016-02-18] Live polling-day broadcast coverage and real-time constituency tallying.
 - [2016-02-19] Continued live coverage, regional swing breakdowns, and audit verification.

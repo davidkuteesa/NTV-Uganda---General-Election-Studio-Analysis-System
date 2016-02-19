@@ -10,7 +10,7 @@ Engineered to ingest, validate, and display live polling-station tallies, region
 ## Broadcast Team Supported
 The studio dashboards and live data workflows supported NTV Uganda's flagship election-night presenting team:
 * **Faridah Nakazibwe** — Anchor & Studio Presenter
-* **Frank Walusimbi** — Anchor & Studio Presenter
+* **Brian Mulondo** — Anchor & Studio Presenter
 * **Joel Ssenyonyi** — News Anchor & Election Presenter *(now Member of Parliament for Nakawa West and Leader of the Opposition in the Parliament of Uganda)*
 
 ## Studio Screenshots (2016 Coverage)
@@ -21,7 +21,7 @@ The studio dashboards and live data workflows supported NTV Uganda's flagship el
 
 | ![NTV Uganda 2016 Election Studio — Anchor Coordination](screenshots/ntv_rais_2016_3.png) | ![NTV Uganda 2016 Election Studio — Interactive Touch Display](screenshots/ntv_rais_2016_4.png) |
 |---|---|
-| **Anchor Coordination:** Faridah Nakazibwe, Frank Walusimbi, and Joel Ssenyonyi cross-checking verified constituency figures before going to air. | **Interactive Studio Display:** Live drilling into regional vote shares between Yoweri Kaguta Museveni and Dr. Kizza Besigye during the broadcast. |
+| **Anchor Coordination:** Faridah Nakazibwe, Brian Mulondo, and Joel Ssenyonyi cross-checking verified constituency figures before going to air. | **Interactive Studio Display:** Live drilling into regional vote shares between Yoweri Kaguta Museveni and Dr. Kizza Besigye during the broadcast. |
 
 ## Key Features
 * **Live Data Ingestion & Aggregation:** Automated processing of incoming constituency and district results with validation checks to prevent duplicate or malformed entries.
